@@ -242,3 +242,4 @@
     <x-menupopular :categories="$categories" />
 
 @endsection
+
